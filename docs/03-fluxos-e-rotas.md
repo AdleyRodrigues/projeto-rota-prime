@@ -15,10 +15,10 @@ flowchart TD
     Splash --> Login[Login Simulado]
     Login --> Profile{Perfil Selecionado?}
     
-    Profile -->|luan@cliente.com| Customer[Área Cliente]
-    Profile -->|contato@...| Commerce[Área Comércio]
-    Profile -->|ana@entregadora| Courier[Área Entregador]
-    Profile -->|admin@rotaprime| Admin[Área Admin]
+    Profile -->|"luan@cliente.com"| Customer[Área Cliente]
+    Profile -->|"contato@..."| Commerce[Área Comércio]
+    Profile -->|"ana@entregadora"| Courier[Área Entregador]
+    Profile -->|"admin@rotaprime"| Admin[Área Admin]
 ```
 
 ---
